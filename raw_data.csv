@@ -1,0 +1,33 @@
+CustomerID,Name,Age,City,Department,Sales
+1.0,Charlie,55.0,Houston,HR,6542.0
+2.0,Frank,30.0,,Finance,7963.0
+3.0,Frank,48.0,New York,,9315.0
+4.0,Charlie,34.0,los angeles,,6420.0
+5.0,Eva,,New York,sales,7289.0
+6.0,Charlie,47.0,los angeles,Finance,
+,Bob,30.0,,IT,8458.0
+8.0,David,24.0,Houston,Finance,3247.0
+9.0,Frank,40.0,Houston,IT,5289.0
+10.0,David,,New York,,2671.0
+11.0,Charlie,56.0,,sales,7200.0
+12.0,Helen,57.0,Houston,IT,
+13.0,Alice,25.0,los angeles,IT,1017.0
+,Frank,54.0,los angeles,sales,2195.0
+15.0,Bob,,los angeles,Sales,7599.0
+16.0,Grace,55.0,CHICAGO,Sales,7351.0
+17.0,Frank,38.0,,sales,3031.0
+18.0,David,24.0,,IT,
+19.0,David,56.0,,sales,5973.0
+20.0,David,,los angeles,Finance,3572.0
+,Charlie,36.0,los angeles,HR,4238.0
+22.0,Grace,57.0,New York,HR,6000.0
+23.0,Bob,48.0,los angeles,sales,3344.0
+24.0,Bob,55.0,los angeles,,
+25.0,Helen,,CHICAGO,sales,9454.0
+26.0,Frank,22.0,New York,sales,3273.0
+27.0,Bob,49.0,CHICAGO,Finance,6422.0
+,David,24.0,Houston,HR,1900.0
+29.0,Bob,31.0,CHICAGO,Finance,4162.0
+30.0,Frank,,los angeles,,
+3.0,Frank,48.0,New York,,9315.0
+6.0,Charlie,47.0,los angeles,Finance,
